@@ -1,2 +1,2 @@
-# jurnal-belajar-it
+# jurnal-belajar-IT
 Catatan belajar IT saya.
