@@ -8,4 +8,4 @@ README membantu pembaca memahami tujuan jurnal saya.
 - Saya memeriksa hasilnya melalui Preview.
 
 ## Target Berikutnya
-Saya ingin belajar mencatat perubahan pada berkas jurnal.
+Saya ingin membuka riwayat catatan dan menemukan satu kalimat yang berubah.
